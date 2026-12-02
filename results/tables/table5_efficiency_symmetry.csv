@@ -1,0 +1,12 @@
+Method,Params,Batch64_Latency_ms,Throughput_pep_per_s,Peak_VRAM_MB,Hardware_Session
+ToxIBTL,748161,,82903.3,,gpu_session_1
+ToxMSRC,341377,,61286.1,,gpu_session_2
+CAPTP,358785,,49290.2,,gpu_session_2
+GCN,222849,,66031.3,,gpu_session_2
+GAT,223233,,39244.8,,gpu_session_2
+GraphSAGE,272001,,61034.9,,gpu_session_2
+ChebConv,321153,,50931.4,,gpu_session_2
+ToxMamba,1664614,,16353.5,,gpu_session_1
+StrucToxNet,1452289,,2603.0,,gpu_session_1
+PeptiTox,1475969,,1787.4,,gpu_session_1
+TopoTox (Ours),2091197,,4554.6,,gpu_session_1

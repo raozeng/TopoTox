@@ -1,0 +1,58 @@
+{
+  "mode": "full",
+  "benchmark": "PeptiTox / ToxIBTL Official Short-Peptide Toxicity Benchmark",
+  "max_len": 50,
+  "esm_dim": 1280,
+  "esm_3d_hydrated": false,
+  "hydration_info": null,
+  "host_feature_Probe": {
+    "feature_root": null,
+    "esm_found": 0,
+    "structure_found": 0,
+    "total_expected": 3864,
+    "complete": false,
+    "checked_existing_dirs": []
+  },
+  "raw_sha256": {
+    "merged_data.csv": "9010298453052cab1fea606cccfa9d2e7ff3ebbdfb3dd07823f9e647f8880980",
+    "edit80_split42.json": "e0be42b77b715073904d3b3ef633f4973c953e79c7462db857738033256246c6",
+    "aaindex1.csv": "4b7f5632eb715ebd0af999030b9db493cb12982e57a9762c3b3f624b49829240",
+    "merged_data_ordered_seq_label": "9010298453052cab1fea606cccfa9d2e7ff3ebbdfb3dd07823f9e647f8880980",
+    "feature_hashes.json": "3e40eea6e7e4668cdd56d58249d9832d79abaf0ca575a31fd0448e36236df111",
+    "selected_cases.csv": "cd3dd933f25d079eb08a11963ece8dd6685e1dcc7dc6271b22ee4ee69d6ef6ee"
+  },
+  "processed_pt_sha256": "c04a18b83a131d9a22408d3794ddef9b1062cf6d1e027d2a17994c1b8e4713a0",
+  "processed_pt_size_mb": 42.41,
+  "representative_cases_count": 12,
+  "datasets": [
+    {
+      "dataset_name": "peptitox_5fold",
+      "file": "peptitox_3864.pt",
+      "splits_file": "splits_peptitox.json",
+      "split_key": "peptitox_5fold",
+      "tensor_compounds": 3864,
+      "tensor_proteins": 3864,
+      "tensor_interactions": 3864,
+      "table1_compounds": 3864,
+      "table1_proteins": 3864,
+      "table1_active": 1932,
+      "table1_inactive": 1932,
+      "num_folds": 5
+    },
+    {
+      "dataset_name": "peptitox_edit80",
+      "file": "peptitox_3864.pt",
+      "splits_file": "splits_peptitox.json",
+      "split_key": "peptitox_edit80",
+      "tensor_compounds": 3864,
+      "tensor_proteins": 3864,
+      "tensor_interactions": 3864,
+      "table1_compounds": 3864,
+      "table1_proteins": 3864,
+      "table1_active": 1932,
+      "table1_inactive": 1932,
+      "num_clusters": 3138,
+      "num_folds": 5
+    }
+  ]
+}

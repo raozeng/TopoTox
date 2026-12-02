@@ -1,0 +1,889 @@
+{
+  "peptitox_edit50": {
+    "CAPTP": {
+      "display_name": "CAPTP",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.84132,
+        "Specificity": 0.88714,
+        "FDR": 0.11346,
+        "Accuracy": 0.86423,
+        "F1": 0.85965,
+        "MCC": 0.73454,
+        "AUROC": 0.93898,
+        "AUPRC": 0.93601,
+        "Brier": 0.10665,
+        "ECE": 0.08228,
+        "FPR": 0.11286
+      },
+      "seed_std": {
+        "Sensitivity": 0.01788,
+        "Specificity": 0.01532,
+        "FDR": 0.01369,
+        "Accuracy": 0.00592,
+        "F1": 0.00661,
+        "MCC": 0.01238,
+        "AUROC": 0.0031,
+        "AUPRC": 0.00512,
+        "Brier": 0.00405,
+        "ECE": 0.00477,
+        "FPR": 0.01532
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.20344,
+          "AUROC": 0.79388,
+          "AUPRC": 0.33599,
+          "FPR": 0.02643
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.30702,
+          "AUROC": 0.73263,
+          "AUPRC": 0.48184,
+          "FPR": 0.15059
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.62772,
+          "AUROC": 0.84567,
+          "AUPRC": 0.94645,
+          "FPR": 0.34977
+        }
+      }
+    },
+    "ChebConv": {
+      "display_name": "ChebConv",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.87203,
+        "Specificity": 0.85663,
+        "FDR": 0.13825,
+        "Accuracy": 0.86432,
+        "F1": 0.86494,
+        "MCC": 0.73198,
+        "AUROC": 0.93034,
+        "AUPRC": 0.92456,
+        "Brier": 0.10469,
+        "ECE": 0.06792,
+        "FPR": 0.14337
+      },
+      "seed_std": {
+        "Sensitivity": 0.00911,
+        "Specificity": 0.01995,
+        "FDR": 0.01567,
+        "Accuracy": 0.00559,
+        "F1": 0.00342,
+        "MCC": 0.01136,
+        "AUROC": 0.00287,
+        "AUPRC": 0.00462,
+        "Brier": 0.00297,
+        "ECE": 0.00294,
+        "FPR": 0.01995
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.2287,
+          "AUROC": 0.76977,
+          "AUPRC": 0.31287,
+          "FPR": 0.04746
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.26141,
+          "AUROC": 0.75663,
+          "AUPRC": 0.47699,
+          "FPR": 0.2022
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.6684,
+          "AUROC": 0.83534,
+          "AUPRC": 0.94157,
+          "FPR": 0.38813
+        }
+      }
+    },
+    "GAT": {
+      "display_name": "GAT",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.86218,
+        "Specificity": 0.87385,
+        "FDR": 0.12442,
+        "Accuracy": 0.86802,
+        "F1": 0.86709,
+        "MCC": 0.73892,
+        "AUROC": 0.93043,
+        "AUPRC": 0.92269,
+        "Brier": 0.10369,
+        "ECE": 0.07042,
+        "FPR": 0.12615
+      },
+      "seed_std": {
+        "Sensitivity": 0.02284,
+        "Specificity": 0.01066,
+        "FDR": 0.00654,
+        "Accuracy": 0.00673,
+        "F1": 0.00889,
+        "MCC": 0.01334,
+        "AUROC": 0.005,
+        "AUPRC": 0.00848,
+        "Brier": 0.00413,
+        "ECE": 0.00432,
+        "FPR": 0.01066
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.22493,
+          "AUROC": 0.78356,
+          "AUPRC": 0.31058,
+          "FPR": 0.03637
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.28698,
+          "AUROC": 0.78902,
+          "AUPRC": 0.52092,
+          "FPR": 0.16497
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.6618,
+          "AUROC": 0.82746,
+          "AUPRC": 0.94122,
+          "FPR": 0.3726
+        }
+      }
+    },
+    "GAT_rank_platt": {
+      "display_name": "GAT (+Rank+Platt)",
+      "use_ranking": true,
+      "use_platt": true,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.86774,
+        "Specificity": 0.87731,
+        "FDR": 0.12201,
+        "Accuracy": 0.87251,
+        "F1": 0.87072,
+        "MCC": 0.748,
+        "AUROC": 0.9357,
+        "AUPRC": 0.92831,
+        "Brier": 0.09813,
+        "ECE": 0.05806,
+        "FPR": 0.12269
+      },
+      "seed_std": {
+        "Sensitivity": 0.01379,
+        "Specificity": 0.0061,
+        "FDR": 0.00555,
+        "Accuracy": 0.00639,
+        "F1": 0.00804,
+        "MCC": 0.01106,
+        "AUROC": 0.0011,
+        "AUPRC": 0.00223,
+        "Brier": 0.0013,
+        "ECE": 0.00267,
+        "FPR": 0.0061
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.25846,
+          "AUROC": 0.81486,
+          "AUPRC": 0.37155,
+          "FPR": 0.04234
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.35328,
+          "AUROC": 0.80177,
+          "AUPRC": 0.55337,
+          "FPR": 0.1599
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.67721,
+          "AUROC": 0.82999,
+          "AUPRC": 0.93651,
+          "FPR": 0.34064
+        }
+      }
+    },
+    "GCN": {
+      "display_name": "GCN",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.8672,
+        "Specificity": 0.8792,
+        "FDR": 0.11952,
+        "Accuracy": 0.8732,
+        "F1": 0.87184,
+        "MCC": 0.74938,
+        "AUROC": 0.93326,
+        "AUPRC": 0.92606,
+        "Brier": 0.10048,
+        "ECE": 0.06813,
+        "FPR": 0.1208
+      },
+      "seed_std": {
+        "Sensitivity": 0.01363,
+        "Specificity": 0.00884,
+        "FDR": 0.00978,
+        "Accuracy": 0.00677,
+        "F1": 0.00821,
+        "MCC": 0.01259,
+        "AUROC": 0.00864,
+        "AUPRC": 0.01185,
+        "Brier": 0.0026,
+        "ECE": 0.00692,
+        "FPR": 0.00884
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.24416,
+          "AUROC": 0.7979,
+          "AUPRC": 0.34546,
+          "FPR": 0.03524
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.33252,
+          "AUROC": 0.78728,
+          "AUPRC": 0.54902,
+          "FPR": 0.16244
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.68105,
+          "AUROC": 0.83749,
+          "AUPRC": 0.94449,
+          "FPR": 0.35068
+        }
+      }
+    },
+    "GraphSAGE": {
+      "display_name": "GraphSAGE",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.85873,
+        "Specificity": 0.8773,
+        "FDR": 0.1225,
+        "Accuracy": 0.86802,
+        "F1": 0.86614,
+        "MCC": 0.73905,
+        "AUROC": 0.93214,
+        "AUPRC": 0.92602,
+        "Brier": 0.10132,
+        "ECE": 0.06272,
+        "FPR": 0.1227
+      },
+      "seed_std": {
+        "Sensitivity": 0.02544,
+        "Specificity": 0.00987,
+        "FDR": 0.00696,
+        "Accuracy": 0.00803,
+        "F1": 0.01059,
+        "MCC": 0.0148,
+        "AUROC": 0.00301,
+        "AUPRC": 0.00538,
+        "Brier": 0.00444,
+        "ECE": 0.00658,
+        "FPR": 0.00987
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.23091,
+          "AUROC": 0.78273,
+          "AUPRC": 0.33703,
+          "FPR": 0.03183
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.26732,
+          "AUROC": 0.78562,
+          "AUPRC": 0.51891,
+          "FPR": 0.15651
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.65682,
+          "AUROC": 0.82099,
+          "AUPRC": 0.93164,
+          "FPR": 0.37808
+        }
+      }
+    },
+    "GraphSAGE_rank_platt": {
+      "display_name": "GraphSAGE (+Rank+Platt)",
+      "use_ranking": true,
+      "use_platt": true,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.87238,
+        "Specificity": 0.87163,
+        "FDR": 0.12525,
+        "Accuracy": 0.87199,
+        "F1": 0.87147,
+        "MCC": 0.74724,
+        "AUROC": 0.93382,
+        "AUPRC": 0.92671,
+        "Brier": 0.09885,
+        "ECE": 0.05868,
+        "FPR": 0.12837
+      },
+      "seed_std": {
+        "Sensitivity": 0.00754,
+        "Specificity": 0.01046,
+        "FDR": 0.00851,
+        "Accuracy": 0.00149,
+        "F1": 0.00068,
+        "MCC": 0.00305,
+        "AUROC": 0.00114,
+        "AUPRC": 0.00147,
+        "Brier": 0.00068,
+        "ECE": 0.00549,
+        "FPR": 0.01046
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.30787,
+          "AUROC": 0.81325,
+          "AUPRC": 0.41267,
+          "FPR": 0.04092
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.33255,
+          "AUROC": 0.79743,
+          "AUPRC": 0.54597,
+          "FPR": 0.1692
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.66214,
+          "AUROC": 0.82441,
+          "AUPRC": 0.93355,
+          "FPR": 0.3653
+        }
+      }
+    },
+    "PeptiTox": {
+      "display_name": "PeptiTox",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.85614,
+        "Specificity": 0.89127,
+        "FDR": 0.11064,
+        "Accuracy": 0.87372,
+        "F1": 0.87127,
+        "MCC": 0.74973,
+        "AUROC": 0.92851,
+        "AUPRC": 0.92218,
+        "Brier": 0.10427,
+        "ECE": 0.07304,
+        "FPR": 0.10873
+      },
+      "seed_std": {
+        "Sensitivity": 0.0105,
+        "Specificity": 0.0104,
+        "FDR": 0.00811,
+        "Accuracy": 0.00045,
+        "F1": 0.00164,
+        "MCC": 0.00088,
+        "AUROC": 0.00122,
+        "AUPRC": 0.00165,
+        "Brier": 0.00032,
+        "ECE": 0.00114,
+        "FPR": 0.0104
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.19597,
+          "AUROC": 0.75533,
+          "AUPRC": 0.30504,
+          "FPR": 0.01989
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.33079,
+          "AUROC": 0.76078,
+          "AUPRC": 0.49587,
+          "FPR": 0.13959
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.6663,
+          "AUROC": 0.82391,
+          "AUPRC": 0.93344,
+          "FPR": 0.36073
+        }
+      }
+    },
+    "StrucToxNet": {
+      "display_name": "StrucToxNet",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.75003,
+        "Specificity": 0.79141,
+        "FDR": 0.20228,
+        "Accuracy": 0.7707,
+        "F1": 0.76609,
+        "MCC": 0.55124,
+        "AUROC": 0.85679,
+        "AUPRC": 0.83694,
+        "Brier": 0.1585,
+        "ECE": 0.10589,
+        "FPR": 0.20859
+      },
+      "seed_std": {
+        "Sensitivity": 0.02789,
+        "Specificity": 0.05903,
+        "FDR": 0.03975,
+        "Accuracy": 0.02948,
+        "F1": 0.02597,
+        "MCC": 0.05367,
+        "AUROC": 0.01436,
+        "AUPRC": 0.02416,
+        "Brier": 0.00777,
+        "ECE": 0.01057,
+        "FPR": 0.05903
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.02575,
+          "AUROC": 0.5869,
+          "AUPRC": 0.16172,
+          "FPR": 0.1202
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.13753,
+          "AUROC": 0.6569,
+          "AUPRC": 0.39437,
+          "FPR": 0.20389
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.33002,
+          "AUROC": 0.73419,
+          "AUPRC": 0.90748,
+          "FPR": 0.49772
+        }
+      }
+    },
+    "ToxIBTL": {
+      "display_name": "ToxIBTL",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.82489,
+        "Specificity": 0.87883,
+        "FDR": 0.1239,
+        "Accuracy": 0.85189,
+        "F1": 0.84712,
+        "MCC": 0.70854,
+        "AUROC": 0.90402,
+        "AUPRC": 0.89486,
+        "Brier": 0.11801,
+        "ECE": 0.07791,
+        "FPR": 0.12117
+      },
+      "seed_std": {
+        "Sensitivity": 0.00363,
+        "Specificity": 0.00363,
+        "FDR": 0.00338,
+        "Accuracy": 0.00359,
+        "F1": 0.00354,
+        "MCC": 0.00709,
+        "AUROC": 0.00165,
+        "AUPRC": 0.00459,
+        "Brier": 0.0032,
+        "ECE": 0.0117,
+        "FPR": 0.00363
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.02876,
+          "AUROC": 0.6033,
+          "AUPRC": 0.17194,
+          "FPR": 0.01677
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.2231,
+          "AUROC": 0.78166,
+          "AUPRC": 0.52278,
+          "FPR": 0.08883
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.53674,
+          "AUROC": 0.76846,
+          "AUPRC": 0.90772,
+          "FPR": 0.49132
+        }
+      }
+    },
+    "ToxMSRC": {
+      "display_name": "ToxMSRC",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.83806,
+        "Specificity": 0.89887,
+        "FDR": 0.10283,
+        "Accuracy": 0.86846,
+        "F1": 0.86125,
+        "MCC": 0.74476,
+        "AUROC": 0.94273,
+        "AUPRC": 0.94038,
+        "Brier": 0.1024,
+        "ECE": 0.07814,
+        "FPR": 0.10113
+      },
+      "seed_std": {
+        "Sensitivity": 0.00912,
+        "Specificity": 0.00882,
+        "FDR": 0.00787,
+        "Accuracy": 0.00885,
+        "F1": 0.01213,
+        "MCC": 0.01422,
+        "AUROC": 0.0005,
+        "AUPRC": 0.00188,
+        "Brier": 0.00641,
+        "ECE": 0.00652,
+        "FPR": 0.00882
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.1826,
+          "AUROC": 0.83261,
+          "AUPRC": 0.36697,
+          "FPR": 0.02018
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.29334,
+          "AUROC": 0.731,
+          "AUPRC": 0.49308,
+          "FPR": 0.13706
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.65388,
+          "AUROC": 0.85027,
+          "AUPRC": 0.94908,
+          "FPR": 0.32237
+        }
+      }
+    },
+    "ToxMamba": {
+      "display_name": "ToxMamba",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.86807,
+        "Specificity": 0.88008,
+        "FDR": 0.11894,
+        "Accuracy": 0.87406,
+        "F1": 0.8728,
+        "MCC": 0.75081,
+        "AUROC": 0.93286,
+        "AUPRC": 0.92799,
+        "Brier": 0.10066,
+        "ECE": 0.0675,
+        "FPR": 0.11992
+      },
+      "seed_std": {
+        "Sensitivity": 0.00622,
+        "Specificity": 0.01715,
+        "FDR": 0.0142,
+        "Accuracy": 0.00557,
+        "F1": 0.00421,
+        "MCC": 0.01082,
+        "AUROC": 0.00083,
+        "AUPRC": 0.00271,
+        "Brier": 0.00287,
+        "ECE": 0.0045,
+        "FPR": 0.01715
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.25152,
+          "AUROC": 0.8029,
+          "AUPRC": 0.35,
+          "FPR": 0.03268
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.30304,
+          "AUROC": 0.802,
+          "AUPRC": 0.55779,
+          "FPR": 0.15313
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.68392,
+          "AUROC": 0.8331,
+          "AUPRC": 0.94355,
+          "FPR": 0.36438
+        }
+      }
+    },
+    "ToxinPred3_ET": {
+      "display_name": "ToxinPred3_ET",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.8439,
+        "Specificity": 0.92163,
+        "FDR": 0.08156,
+        "Accuracy": 0.88278,
+        "F1": 0.87764,
+        "MCC": 0.77068,
+        "AUROC": 0.9386,
+        "AUPRC": 0.92669,
+        "Brier": 0.09738,
+        "ECE": 0.10137,
+        "FPR": 0.07837
+      },
+      "seed_std": {
+        "Sensitivity": 0.00294,
+        "Specificity": 0.00149,
+        "FDR": 0.00139,
+        "Accuracy": 0.00078,
+        "F1": 0.00115,
+        "MCC": 0.00117,
+        "AUROC": 0.00088,
+        "AUPRC": 0.00251,
+        "Brier": 0.00029,
+        "ECE": 0.00156,
+        "FPR": 0.00149
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.16994,
+          "AUROC": 0.81881,
+          "AUPRC": 0.42948,
+          "FPR": 0.00057
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.34265,
+          "AUROC": 0.82268,
+          "AUPRC": 0.57764,
+          "FPR": 0.06684
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.69428,
+          "AUROC": 0.8271,
+          "AUPRC": 0.91605,
+          "FPR": 0.34064
+        }
+      }
+    },
+    "full_model": {
+      "display_name": "TopoMamba (Ours)",
+      "use_ranking": true,
+      "use_platt": true,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.86877,
+        "Specificity": 0.87853,
+        "FDR": 0.11992,
+        "Accuracy": 0.87363,
+        "F1": 0.87185,
+        "MCC": 0.75081,
+        "AUROC": 0.93652,
+        "AUPRC": 0.92495,
+        "Brier": 0.09702,
+        "ECE": 0.06318,
+        "FPR": 0.12147
+      },
+      "seed_std": {
+        "Sensitivity": 0.01185,
+        "Specificity": 0.00284,
+        "FDR": 0.00286,
+        "Accuracy": 0.0071,
+        "F1": 0.00894,
+        "MCC": 0.01226,
+        "AUROC": 0.00201,
+        "AUPRC": 0.00997,
+        "Brier": 0.00202,
+        "ECE": 0.00641,
+        "FPR": 0.00284
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.28626,
+          "AUROC": 0.80296,
+          "AUPRC": 0.3789,
+          "FPR": 0.04064
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.34945,
+          "AUROC": 0.80633,
+          "AUPRC": 0.56079,
+          "FPR": 0.16582
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.67729,
+          "AUROC": 0.81822,
+          "AUPRC": 0.92226,
+          "FPR": 0.33333
+        }
+      }
+    },
+    "topomamba_bce_only": {
+      "display_name": "TopoMamba (BCE-Only)",
+      "use_ranking": false,
+      "use_platt": false,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "seed_mean": {
+        "Sensitivity": 0.87116,
+        "Specificity": 0.88697,
+        "FDR": 0.11222,
+        "Accuracy": 0.87907,
+        "F1": 0.87789,
+        "MCC": 0.76068,
+        "AUROC": 0.93876,
+        "AUPRC": 0.92346,
+        "Brier": 0.09482,
+        "ECE": 0.05627,
+        "FPR": 0.11303
+      },
+      "seed_std": {
+        "Sensitivity": 0.00966,
+        "Specificity": 0.01115,
+        "FDR": 0.00731,
+        "Accuracy": 0.00083,
+        "F1": 0.00101,
+        "MCC": 0.00106,
+        "AUROC": 0.00578,
+        "AUPRC": 0.01875,
+        "Brier": 0.00195,
+        "ECE": 0.00428,
+        "FPR": 0.01115
+      },
+      "oof_strata": {
+        "C0": {
+          "count": 1334,
+          "MCC": 0.28228,
+          "AUROC": 0.82568,
+          "AUPRC": 0.39374,
+          "FPR": 0.02813
+        },
+        "C1_2": {
+          "count": 544,
+          "MCC": 0.32061,
+          "AUROC": 0.79103,
+          "AUPRC": 0.54467,
+          "FPR": 0.16244
+        },
+        "C3plus": {
+          "count": 1986,
+          "MCC": 0.70483,
+          "AUROC": 0.85455,
+          "AUPRC": 0.94815,
+          "FPR": 0.33242
+        }
+      }
+    }
+  }
+}

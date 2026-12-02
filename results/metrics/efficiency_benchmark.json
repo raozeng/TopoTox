@@ -1,0 +1,122 @@
+{
+  "benchmarks": [
+    {
+      "model": "TopoMamba (Ours)",
+      "variant": "full_model",
+      "device": "cuda",
+      "trainable_parameters": 2091197,
+      "params_millions": 2.091,
+      "latency_bs1_ms": 12.606,
+      "latency_bs64_ms": 14.052,
+      "throughput_peptides_per_sec": 4554.6,
+      "peak_memory_mb": 139.28,
+      "L15_ms": 9.309,
+      "L25_ms": 10.741,
+      "L35_ms": 12.257,
+      "L50_ms": 14.26
+    },
+    {
+      "model": "PeptiTox",
+      "variant": "PeptiTox",
+      "device": "cuda",
+      "trainable_parameters": 1475969,
+      "params_millions": 1.476,
+      "latency_bs1_ms": 4.202,
+      "latency_bs64_ms": 35.806,
+      "throughput_peptides_per_sec": 1787.4,
+      "peak_memory_mb": 253.97,
+      "L15_ms": 14.9,
+      "L25_ms": 17.68,
+      "L35_ms": 21.708,
+      "L50_ms": 29.006
+    },
+    {
+      "model": "GCN",
+      "variant": "GCN",
+      "device": "cuda",
+      "trainable_parameters": 389569,
+      "params_millions": 0.39,
+      "latency_bs1_ms": 1.924,
+      "latency_bs64_ms": 1.954,
+      "throughput_peptides_per_sec": 32748.9,
+      "peak_memory_mb": 65.79
+    },
+    {
+      "model": "ChebConv",
+      "variant": "ChebConv",
+      "device": "cuda",
+      "trainable_parameters": 610753,
+      "params_millions": 0.611,
+      "latency_bs1_ms": 2.099,
+      "latency_bs64_ms": 2.181,
+      "throughput_peptides_per_sec": 29349.3,
+      "peak_memory_mb": 67.23
+    },
+    {
+      "model": "GraphSAGE",
+      "variant": "GraphSAGE",
+      "device": "cuda",
+      "trainable_parameters": 500161,
+      "params_millions": 0.5,
+      "latency_bs1_ms": 2.026,
+      "latency_bs64_ms": 2.114,
+      "throughput_peptides_per_sec": 30271.0,
+      "peak_memory_mb": 66.2
+    },
+    {
+      "model": "GAT",
+      "variant": "GAT",
+      "device": "cuda",
+      "trainable_parameters": 390145,
+      "params_millions": 0.39,
+      "latency_bs1_ms": 2.366,
+      "latency_bs64_ms": 2.411,
+      "throughput_peptides_per_sec": 26544.4,
+      "peak_memory_mb": 65.2
+    },
+    {
+      "model": "ToxIBTL",
+      "variant": "ToxIBTL",
+      "device": "cuda",
+      "trainable_parameters": 748161,
+      "params_millions": 0.748,
+      "latency_bs1_ms": 0.552,
+      "latency_bs64_ms": 0.772,
+      "throughput_peptides_per_sec": 82903.3,
+      "peak_memory_mb": 125.05
+    },
+    {
+      "model": "CAPTP",
+      "variant": "CAPTP",
+      "device": "cuda",
+      "trainable_parameters": 1069921,
+      "params_millions": 1.07,
+      "latency_bs1_ms": 0.785,
+      "latency_bs64_ms": 1.505,
+      "throughput_peptides_per_sec": 42516.6,
+      "peak_memory_mb": 73.7
+    },
+    {
+      "model": "StrucToxNet",
+      "variant": "StrucToxNet",
+      "device": "cuda",
+      "trainable_parameters": 1452289,
+      "params_millions": 1.452,
+      "latency_bs1_ms": 1.644,
+      "latency_bs64_ms": 24.587,
+      "throughput_peptides_per_sec": 2603.0,
+      "peak_memory_mb": 523.14
+    },
+    {
+      "model": "ToxMamba",
+      "variant": "ToxMamba",
+      "device": "cuda",
+      "trainable_parameters": 1664614,
+      "params_millions": 1.665,
+      "latency_bs1_ms": 2.024,
+      "latency_bs64_ms": 3.914,
+      "throughput_peptides_per_sec": 16353.5,
+      "peak_memory_mb": 139.0
+    }
+  ]
+}

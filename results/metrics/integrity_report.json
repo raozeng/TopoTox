@@ -1,0 +1,21 @@
+{
+  "status": "PASSED",
+  "mode": "full",
+  "completed_runs": 126,
+  "zero_nan_or_inf": 1,
+  "best_pth_exists": 1,
+  "best_pth_path": "checkpoints/best.pth",
+  "best_pth_size_mb": 40.021,
+  "se3_invariance_passed": 1,
+  "se3_max_abs_logit_diff": 1.4901161193847656e-05,
+  "padding_invariance_passed": 1,
+  "padding_max_abs_logit_diff": 4.76837158203125e-07,
+  "tables_generated": [
+    "table_ablations_peptitox_5fold.csv",
+    "table_ablations_peptitox_edit80.csv",
+    "table_efficiency.csv",
+    "table_main_peptitox_5fold.csv",
+    "table_main_peptitox_edit80.csv",
+    "table_strata_analysis.csv"
+  ]
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# macOS / Editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local dry-run / temporary artifacts
+data_dry_run/
+results_dry_run/
+*.log
+*.tar.gz
