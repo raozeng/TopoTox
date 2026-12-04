@@ -48,13 +48,15 @@ EXPECTED_RAW_HASHES: Dict[str, str] = {
     "aaindex1.csv": "4b7f5632eb715ebd0af999030b9db493cb12982e57a9762c3b3f624b49829240",
 }
 
-# 6-D residue physicochemical descriptors:
+# 6-D residue physicochemical descriptors computed for the 23-D global features of the
+# ToxinPred3_ET baseline (TopoTox itself uses its internal Eisenberg 1984 + charge/class/Cys
+# lookup buffer _PHYSICO_RAW in model.py, matching Eq. 1 of the manuscript):
 #   [p_hyd (Kyte-Doolittle / 4.5 in [-1, 1]),
-#    p_chg (formal net side-chain charge at pH 7.4 in [-1, +1]),
+#    p_chg (approximate fractional side-chain charge at pH 7.4 in [-1, +1]),
 #    p_vol (normalized van der Waals volume in [0, 1]),
 #    p_pol (normalized Grantham polarity in [-1, 1]),
 #    p_hlx (normalized Chou-Fasman alpha-helix propensity in [-1, 1]),
-#    p_amp (normalized Eisenberg interfacial amphipathicity / aromaticity in [-1, 1])]
+#    p_amp (normalized Eisenberg 1982 consensus hydrophobicity in [-1, 1])]
 _KD_HYDROPATHY = {
     "A": 1.8, "C": 2.5, "D": -3.5, "E": -3.5, "F": 2.8,
     "G": -0.4, "H": -3.2, "I": 4.5, "K": -3.9, "L": 3.8,
@@ -85,14 +87,14 @@ _CHOU_FASMAN_HELIX = {
     "M": 1.45, "N": 0.67, "P": 0.57, "Q": 1.11, "R": 0.98,
     "S": 0.77, "T": 0.83, "V": 1.06, "W": 1.08, "Y": 0.69,
 }
-_EISENBERG_INTERFACE = {
+_EISENBERG_1982_CONSENSUS = {
     "A": 0.25, "C": 0.04, "D": -0.72, "E": -0.62, "F": 0.61,
     "G": 0.16, "H": -0.40, "I": 0.73, "K": -1.10, "L": 0.53,
     "M": 0.26, "N": -0.64, "P": -0.07, "Q": -0.69, "R": -1.76,
     "S": -0.26, "T": -0.18, "V": 0.54, "W": 0.37, "Y": 0.02,
 }
 
-# Standard NCBI BLOSUM62 matrix ordered by CANONICAL_AA = "ACDEFGHIKLMNPQRSTVWY"
+# Standard NCBI BLOSUM62 matrix (reordered to CANONICAL_AA in build_blosum62_lookup)
 _BLOSUM62_ORDER = "ARNDCQEGHILKMFPSTWYV"
 _BLOSUM62_RAW_ROWS = [
     [ 4, -1, -2, -2,  0, -1, -1,  0, -2, -1, -1, -1, -1, -2, -1,  1,  0, -3, -2,  0],  # A
@@ -143,7 +145,7 @@ def build_physico_lookup() -> np.ndarray:
         vol = (_VDW_VOLUME[aa] - 48.0) / (163.0 - 48.0)  # [0, 1]
         pol = 2.0 * (_GRANTHAM_POLARITY[aa] - 4.9) / (13.0 - 4.9) - 1.0  # [-1, 1]
         hlx = 2.0 * (_CHOU_FASMAN_HELIX[aa] - 0.57) / (1.51 - 0.57) - 1.0  # [-1, 1]
-        amp = 2.0 * (_EISENBERG_INTERFACE[aa] - (-1.76)) / (0.73 - (-1.76)) - 1.0  # [-1, 1]
+        amp = 2.0 * (_EISENBERG_1982_CONSENSUS[aa] - (-1.76)) / (0.73 - (-1.76)) - 1.0  # [-1, 1]
         table[idx] = np.array([hyd, chg, vol, pol, hlx, amp], dtype=np.float32)
     return table
 
@@ -1468,10 +1470,10 @@ def generate_ideal_l_peptide_5atom_coords(seq: str, seed: int) -> np.ndarray:
         e_b = np.cross(e_t, e_r)
         e_b /= float(np.linalg.norm(e_b) + 1e-8)
 
-        # Tetrahedral N-CA-C geometry (~111 deg bond angle => non-collinear u_i, v_i)
-        u_dir = -0.82 * e_t + 0.57 * e_r
+        # Tetrahedral N-CA-C geometry (~111.1 deg bond angle: (-u_dir) . v_dir = -0.36)
+        u_dir = 0.60 * e_t - 0.80 * e_r
         u_dir /= float(np.linalg.norm(u_dir) + 1e-8)
-        v_dir = 0.82 * e_t + 0.57 * e_b
+        v_dir = 0.60 * e_t + 0.80 * e_b
         v_dir /= float(np.linalg.norm(v_dir) + 1e-8)
 
         n_xyz = ca - 1.46 * u_dir
@@ -1484,8 +1486,11 @@ def generate_ideal_l_peptide_5atom_coords(seq: str, seed: int) -> np.ndarray:
             r_xyz = ca.copy()
         else:
             sc_len = 1.95 if aa == "C" else (2.45 if aa in "KRWFY" else 2.15)
-            # Point side chain outward along e_r + chiral L-peptide L-hand offset
-            r_dir = 0.88 * e_r - 0.34 * e_b - 0.33 * e_t
+            # Exact L-amino acid tetrahedral side-chain direction from raw (N, CA, C) vectors
+            b_raw = ca - n_xyz
+            c_raw = c_xyz - ca
+            a_raw = np.cross(b_raw, c_raw)
+            r_dir = -0.58273431 * a_raw + 0.56802827 * b_raw - 0.54067466 * c_raw
             r_dir /= float(np.linalg.norm(r_dir) + 1e-8)
             r_xyz = ca + sc_len * r_dir + rng.normal(0.0, 0.02, size=3).astype(np.float32)
 

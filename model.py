@@ -119,9 +119,8 @@ def compute_local_frames_and_sidechains(
     sc_vec = X[:, :, 4] - X[:, :, 1]
     sc_len = safe_norm(sc_vec, dim=-1, keepdim=True)
 
-    # Virtual C_beta direction from (N, Ca, C) for Glycine (sc_len <= 0.2 A)
-    a_cb = safe_normalize(torch.linalg.cross(u_nc, v_cc, dim=-1), dim=-1)
-    virt_cb = safe_normalize(-0.58273431 * a_cb + 0.56802827 * u_nc - 0.54067466 * v_cc, dim=-1)
+    # L-oriented virtual C_beta fallback direction in unit (n, u, v) basis for glycine (sc_len <= 0.2 A)
+    virt_cb = safe_normalize(-0.58273431 * n_vec + 0.56802827 * u_nc - 0.54067466 * v_cc, dim=-1)
     v_side = torch.where(sc_len > 0.2, safe_normalize(sc_vec, dim=-1), virt_cb) * m_f
 
     anchor = (X[:, :, 1] + sc_len.clamp(min=2.8) * v_side) * m_f

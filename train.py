@@ -523,9 +523,10 @@ def run_cv_experiment(
     n_total = len(bundle["sequences"])
     proposed_flag = is_proposed_family(canon_model, canon_abl)
 
-    # Standard BCE loss is used by default across all models.
+    # Plain BCE-Only is the default general-purpose deployment recipe (manuscript Section 2.5);
+    # pass --use-ranking and/or --use-platt (or recipe overrides) for +Rank+Platt calibration.
     use_ranking = bool(use_ranking_override) if use_ranking_override is not None else False
-    use_platt = bool(use_platt_override) if use_platt_override is not None else (proposed_flag and (mode == "full"))
+    use_platt = bool(use_platt_override) if use_platt_override is not None else False
 
     completed_folds: Dict[int, Dict[str, Any]] = {}
     fold_state_dicts: Dict[int, Dict[str, torch.Tensor]] = {}
@@ -1059,6 +1060,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--amp", action="store_true")
     p.add_argument("--skip-existing", action="store_true", default=True)
     p.add_argument("--force-rerun", action="store_true")
+    p.add_argument("--use-ranking", action="store_true", help="Enable cysteine/length-matched pairwise margin ranking loss.")
+    p.add_argument("--use-platt", action="store_true", help="Enable inner-validation L2-regularized Platt probability calibration.")
     return p.parse_args()
 
 
@@ -1095,6 +1098,8 @@ def main() -> None:
             use_amp=args.amp,
             skip_existing=args.skip_existing,
             force_rerun=args.force_rerun,
+            use_ranking_override=args.use_ranking,
+            use_platt_override=args.use_platt,
         )
 
 
