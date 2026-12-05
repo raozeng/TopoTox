@@ -3,10 +3,10 @@
 Official PyTorch implementation, curated datasets, homology-deconfounded splits, pretrained checkpoints (`.pth`), benchmark results, and analysis/figure scripts for:
 
 > **TopoTox: Topology-Aware 3D Geometric Modeling for Peptide Toxicity Prediction**  
-> Rongjie Liu<sup>1</sup>, Xinyi Ding<sup>1</sup>, Junyao Wu<sup>1</sup>, Fang Fang<sup>2</sup>, Yu Zhou<sup>1,*</sup>, Rao Zeng<sup>1,3,*</sup>  
+> Rongjie Liu<sup>1</sup>, Xinyi Ding<sup>1</sup>, Junyao Wu<sup>1</sup>, Fang Fang<sup>3</sup>, Yu Zhou<sup>1,*</sup>, Rao Zeng<sup>1,2,*</sup>  
 > <sup>1</sup>School of Artificial Intelligence, Hainan Normal University, Haikou 571158, China  
-> <sup>2</sup>School of Information Engineering, Hainan Vocational University of Science and Technology, Haikou 571126, China  
-> <sup>3</sup>Key Laboratory of Data Science and Smart Education, Ministry of Education, Hainan Normal University, Haikou 571158, China  
+> <sup>2</sup>Key Laboratory of Data Science and Smart Education, Ministry of Education, Hainan Normal University, Haikou 571158, China  
+> <sup>3</sup>School of Information Engineering, Hainan Vocational University of Science and Technology, Haikou 571126, China  
 > <sup>*</sup>Corresponding authors: `zhouyu@hainnu.edu.cn`, `rao.zeng@hainnu.edu.cn`
 
 <p align="center">
